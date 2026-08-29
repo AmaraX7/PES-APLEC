@@ -4,9 +4,9 @@
 
 ## Codi:
 
-- [Frontend](https://github.com/pes2526q2-21-gei-upc/Aplec/tree/develop/frontend)
-- [Backend](https://github.com/pes2526q2-21-gei-upc/Aplec/tree/develop/backend)
-- [Repositori oficial](https://github.com/pes2526q2-21-gei-upc/Aplec)
+- [Frontend]((https://github.com/AmaraX7/Aplec/tree/main/frontend))
+- [Backend]((https://github.com/AmaraX7/Aplec/tree/main/backend))
+- [Repositori oficial]((https://github.com/AmaraX7/Aplec))
 
 ## Documentació:
 
