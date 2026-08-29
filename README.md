@@ -1,15 +1,12 @@
 # PES - Aplec
-
 📱 L'APLEC - Agenda cultural de Catalunya amb gamificació - Projecte de PES Primavera 2026 - FIB UPC
 
 ## Codi:
-
-- [Frontend]((https://github.com/AmaraX7/Aplec/tree/main/frontend))
-- [Backend]((https://github.com/AmaraX7/Aplec/tree/main/backend))
-- [Repositori oficial]((https://github.com/AmaraX7/Aplec))
+- [Frontend](https://github.com/AmaraX7/Aplec/tree/main/frontend)
+- [Backend](https://github.com/AmaraX7/Aplec/tree/main/backend)
+- [Repositori oficial](https://github.com/AmaraX7/Aplec)
 
 ## Documentació:
-
 - [Inception 1](documentacio/inception-1)
 - [Inception 2](documentacio/inception-2)
 - [Sprint 1](documentacio/sprint-1)
@@ -19,7 +16,6 @@
 - [General](documentacio/general)
 
 ## Autors:
-
 - [Aina Oskam](https://github.com/ainaoskaam)
 - [Anna Escobosa](https://github.com/annaa621)
 - [Izan Guerrero Sevilla](https://github.com/Guerrero018)
